@@ -1,0 +1,8 @@
+{
+
+	"tasks": {
+		"css:build": "deno run -A scripts/build-css.js",
+    	"css:watch": "deno run -A --watch=css scripts/build-css.js"
+	}
+
+}
